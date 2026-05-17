@@ -1,0 +1,67 @@
+================================================================
+       GREENWOOD PUBLIC LIBRARY — MEMBER & BOOK RECORDS
+             Data Export :: March 2025 :: Branch: Central
+================================================================
+
+SECTION 1: MEMBER REGISTRY
+---------------------------
+MemberID: M1001 | Name: Ananya Sharma     | Age: 24 | Email: ananya.sharma@gmail.com    | Phone: 9876543210 | City: Hyderabad | Joined: 2021-06-15 | Status: Active
+MemberID: M1002 | Name: Rohan Mehta       | Age: 31 | Email: rohan.mehta@yahoo.com       | Phone: 9123456780 | City: Pune      | Joined: 2019-03-22 | Status: Active
+MemberID: M1003 | Name: Priya Nair        | Age: 19 | Email: priya.nair@outlook.com      | Phone: 8765432190 | City: Chennai   | Joined: 2023-01-10 | Status: Active
+MemberID: M1004 | Name: Kiran Reddy       | Age: 45 | Email: kiran.reddy@hotmail.com     | Phone: 9988776655 | City: Hyderabad | Joined: 2017-11-05 | Status: Inactive
+MemberID: M1005 | Name: Sneha Kulkarni    | Age: 28 | Email: sneha.kulkarni@gmail.com    | Phone: 7654321098 | City: Mumbai    | Joined: 2020-07-19 | Status: Active
+MemberID: M1006 | Name: Arjun Verma       | Age: 36 | Email: arjun.verma@rediffmail.com  | Phone: 9012345678 | City: Delhi     | Joined: 2018-09-30 | Status: Suspended
+MemberID: M1007 | Name: Divya Iyer        | Age: 22 | Email: divya.iyer@gmail.com        | Phone: 8901234567 | City: Bangalore | Joined: 2022-04-25 | Status: Active
+MemberID: M1008 | Name: Manoj Tiwari      | Age: 52 | Email: manoj.tiwari@yahoo.com      | Phone: 9870123456 | City: Lucknow   | Joined: 2016-08-14 | Status: Inactive
+MemberID: M1009 | Name: Kavya Pillai      | Age: 27 | Email: kavya.pillai@gmail.com      | Phone: 7890123456 | City: Hyderabad | Joined: 2021-12-01 | Status: Active
+MemberID: M1010 | Name: Amit Bose         | Age: 33 | Email: amit.bose@outlook.com       | Phone: 9345678901 | City: Kolkata   | Joined: 2020-02-28 | Status: Active
+
+
+SECTION 2: BOOK CATALOG
+------------------------
+BookID: B2001 | Title: The Alchemist                  | Author: Paulo Coelho       | Genre: Fiction       | Year: 1988 | Price: Rs.350  | Copies: 5  | Shelf: A1
+BookID: B2002 | Title: Sapiens                        | Author: Yuval Noah Harari  | Genre: Non-Fiction   | Year: 2011 | Price: Rs.599  | Copies: 3  | Shelf: B3
+BookID: B2003 | Title: Python Crash Course             | Author: Eric Matthes       | Genre: Technology    | Year: 2019 | Price: Rs.850  | Copies: 7  | Shelf: C2
+BookID: B2004 | Title: Atomic Habits                  | Author: James Clear        | Genre: Self-Help     | Year: 2018 | Price: Rs.499  | Copies: 4  | Shelf: D1
+BookID: B2005 | Title: The Great Gatsby               | Author: F. Scott Fitzgerald| Genre: Classic       | Year: 1925 | Price: Rs.275  | Copies: 2  | Shelf: A3
+BookID: B2006 | Title: Deep Work                      | Author: Cal Newport        | Genre: Self-Help     | Year: 2016 | Price: Rs.450  | Copies: 6  | Shelf: D2
+BookID: B2007 | Title: Clean Code                     | Author: Robert C. Martin   | Genre: Technology    | Year: 2008 | Price: Rs.799  | Copies: 4  | Shelf: C1
+BookID: B2008 | Title: To Kill a Mockingbird          | Author: Harper Lee         | Genre: Classic       | Year: 1960 | Price: Rs.320  | Copies: 3  | Shelf: A2
+BookID: B2009 | Title: The Pragmatic Programmer       | Author: Andrew Hunt        | Genre: Technology    | Year: 2019 | Price: Rs.920  | Copies: 2  | Shelf: C3
+BookID: B2010 | Title: Ikigai                         | Author: Hector Garcia      | Genre: Self-Help     | Year: 2016 | Price: Rs.380  | Copies: 8  | Shelf: D3
+
+
+SECTION 3: BORROW TRANSACTIONS
+--------------------------------
+TxnID: T3001 | MemberID: M1001 | BookID: B2003 | BorrowDate: 2025-01-05 | DueDate: 2025-01-19 | ReturnDate: 2025-01-17 | Fine: Rs.0    | Status: Returned
+TxnID: T3002 | MemberID: M1005 | BookID: B2001 | BorrowDate: 2025-01-10 | DueDate: 2025-01-24 | ReturnDate: 2025-01-30 | Fine: Rs.60   | Status: Returned
+TxnID: T3003 | MemberID: M1007 | BookID: B2004 | BorrowDate: 2025-02-01 | DueDate: 2025-02-15 | ReturnDate: NULL       | Fine: Rs.120  | Status: Overdue
+TxnID: T3004 | MemberID: M1002 | BookID: B2007 | BorrowDate: 2025-02-10 | DueDate: 2025-02-24 | ReturnDate: 2025-02-22 | Fine: Rs.0    | Status: Returned
+TxnID: T3005 | MemberID: M1009 | BookID: B2002 | BorrowDate: 2025-02-15 | DueDate: 2025-03-01 | ReturnDate: NULL       | Fine: Rs.200  | Status: Overdue
+TxnID: T3006 | MemberID: M1003 | BookID: B2010 | BorrowDate: 2025-03-01 | DueDate: 2025-03-15 | ReturnDate: 2025-03-14 | Fine: Rs.0    | Status: Returned
+TxnID: T3007 | MemberID: M1010 | BookID: B2005 | BorrowDate: 2025-03-05 | DueDate: 2025-03-19 | ReturnDate: NULL       | Fine: Rs.0    | Status: Borrowed
+TxnID: T3008 | MemberID: M1001 | BookID: B2009 | BorrowDate: 2025-03-10 | DueDate: 2025-03-24 | ReturnDate: NULL       | Fine: Rs.0    | Status: Borrowed
+TxnID: T3009 | MemberID: M1007 | BookID: B2006 | BorrowDate: 2025-03-12 | DueDate: 2025-03-26 | ReturnDate: NULL       | Fine: Rs.0    | Status: Borrowed
+TxnID: T3010 | MemberID: M1005 | BookID: B2008 | BorrowDate: 2025-03-18 | DueDate: 2025-04-01 | ReturnDate: NULL       | Fine: Rs.0    | Status: Borrowed
+
+
+SECTION 4: STAFF DIRECTORY
+----------------------------
+EmpID: E4001 | Name: Dr. Lakshmi Rao     | Role: Head Librarian     | Email: lakshmi.rao@greenwood.lib     | Phone: 9000011111 | Shift: Morning | Joined: 2010-05-01
+EmpID: E4002 | Name: Suresh Babu         | Role: Assistant Librarian| Email: suresh.babu@greenwood.lib     | Phone: 9000022222 | Shift: Evening | Joined: 2015-08-20
+EmpID: E4003 | Name: Meena Joshi         | Role: Cataloguer         | Email: meena.joshi@greenwood.lib     | Phone: 9000033333 | Shift: Morning | Joined: 2018-03-15
+EmpID: E4004 | Name: Ravi Shankar        | Role: IT Support         | Email: ravi.shankar@greenwood.lib    | Phone: 9000044444 | Shift: Morning | Joined: 2020-11-10
+EmpID: E4005 | Name: Fatima Begum        | Role: Security           | Email: fatima.begum@greenwood.lib    | Phone: 9000055555 | Shift: Evening | Joined: 2019-06-25
+
+
+SECTION 5: EVENTS LOG
+----------------------
+EventID: EV001 | Title: Python for Beginners Workshop  | Date: 2025-01-18 | Time: 10:00 AM | Venue: Hall-A | Seats: 40 | Registered: 38 | Coordinator: Ravi Shankar
+EventID: EV002 | Title: Book Club — Sapiens Discussion  | Date: 2025-02-05 | Time: 04:00 PM | Venue: Room-3 | Seats: 20 | Registered: 17 | Coordinator: Dr. Lakshmi Rao
+EventID: EV003 | Title: Career Guidance Seminar         | Date: 2025-02-20 | Time: 11:00 AM | Venue: Hall-B | Seats: 60 | Registered: 55 | Coordinator: Meena Joshi
+EventID: EV004 | Title: Speed Reading Masterclass       | Date: 2025-03-08 | Time: 02:00 PM | Venue: Room-1 | Seats: 15 | Registered: 15 | Coordinator: Suresh Babu
+EventID: EV005 | Title: Digital Literacy Drive          | Date: 2025-03-22 | Time: 09:00 AM | Venue: Hall-A | Seats: 50 | Registered: 42 | Coordinator: Ravi Shankar
+
+================================================================
+                     END OF RECORDS FILE
+================================================================
